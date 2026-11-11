@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>Ctrl+S — вход ВКонтакте</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0B0D12;color:#fff;font:16px/1.5 -apple-system,system-ui,sans-serif;padding:16px;box-sizing:border-box}
+.c{max-width:460px;width:100%;background:#151821;border:1px solid #262B36;border-radius:18px;padding:24px}
+h1{font-size:20px;margin:0 0 8px}p{color:#AEB3C0;margin:0 0 16px}
+textarea{width:100%;box-sizing:border-box;height:110px;background:#0F1218;color:#E8EAF0;border:1px solid #262B36;border-radius:10px;padding:10px;font:13px/1.4 Menlo,monospace;resize:none}
+button{margin-top:12px;width:100%;background:#C6FF3D;color:#0B0D12;border:0;border-radius:12px;padding:14px;font:700 16px inherit;cursor:pointer}
+.err{color:#FF9B9B}
+</style></head><body><div class="c" id="c"></div>
+<script>
+// Страница возврата после входа через VK ID для бота «Ctrl+S Разведка»: показывает код, который нужно отправить боту.
+const q = new URLSearchParams(location.search);
+const c = document.getElementById('c');
+if (q.get('code') && q.get('device_id') && q.get('state')) {
+  const s = ['vk', q.get('code'), q.get('device_id'), q.get('state')].join(':');
+  c.innerHTML = '<h1>Почти готово ✅</h1><p>Скопируйте код и отправьте его боту «Ctrl+S Разведка» одним сообщением. Код действует 10 минут.</p><textarea id="t" readonly></textarea><button id="b">Скопировать код</button>';
+  const t = document.getElementById('t'); t.value = s;
+  document.getElementById('b').onclick = async () => {
+    try { await navigator.clipboard.writeText(s); } catch (e) { t.select(); document.execCommand('copy'); }
+    document.getElementById('b').textContent = 'Скопировано — вставьте в бота';
+  };
+  history.replaceState(null, '', location.pathname); // убираем код из адресной строки
+} else {
+  c.innerHTML = '<h1>Вход не завершён</h1><p class="err" id="e"></p>';
+  document.getElementById('e').textContent = q.get('error_description') || q.get('error') || 'Нет кода. Начните вход заново из бота.'; // textContent — без вставки HTML из адреса
+}
+</script></body></html>
