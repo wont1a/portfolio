@@ -3,16 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ctrl+S — сайты и Telegram-боты для малого бизнеса</title>
-<meta name="description" content="Ctrl+S: сайты и Telegram-боты для кафе, студий, мастеров и малого бизнеса. Базовый лендинг от 7 900 ₽ за 2–3 дня. Каталоги, онлайн-запись и доработки сайтов.">
+<title>Ctrl+S — сайты с онлайн-записью и каталогами для бизнеса</title>
+<meta name="description" content="Разрабатываю сайты для малого бизнеса: лендинги, каталоги и онлайн-запись. Посмотрите коммерческий кейс и попробуйте запись в двух демонстрациях.">
 <meta name="theme-color" content="#0C0C0C">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ctrl+S">
-<meta property="og:title" content="Ctrl+S — сайты и Telegram-боты для малого бизнеса">
-<meta property="og:description" content="Базовый лендинг от 7 900 ₽ за 2–3 дня. Коммерческий кейс «Калинины делают»: каталог, корзина и заказы.">
+<meta property="og:title" content="Ctrl+S — сайты с онлайн-записью и каталогами для бизнеса">
+<meta property="og:description" content="Разрабатываю сайты для малого бизнеса: лендинги, каталоги и онлайн-запись. Посмотрите коммерческий кейс и попробуйте запись в двух демонстрациях.">
 <meta property="og:url" content="https://wont1a.github.io/portfolio/">
-<meta property="og:image" content="https://wont1a.github.io/portfolio/img/og.png">
+<meta property="og:image" content="https://wont1a.github.io/portfolio/img/og-ctrls-v2.png">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ctrl+S — сайты для малого бизнеса, онлайн-запись, каталоги и заявки">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ctrl+S — сайты с онлайн-записью и каталогами для бизнеса">
+<meta name="twitter:description" content="Разрабатываю сайты для малого бизнеса: лендинги, каталоги и онлайн-запись. Посмотрите коммерческий кейс и попробуйте запись в двух демонстрациях.">
+<meta name="twitter:image" content="https://wont1a.github.io/portfolio/img/og-ctrls-v2.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2316191f'/%3E%3Cpath d='M7 19l4-7 4 7' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ctext x='17' y='23' font-family='Arial' font-weight='900' font-size='15' fill='%23b8f53a'%3ES%3C/text%3E%3C/svg%3E">
 <link rel="canonical" href="https://wont1a.github.io/portfolio/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -108,10 +115,9 @@ main{overflow-x:clip;background:var(--bg)}
 .atext{color:var(--fg);font-weight:500;text-align:center;line-height:1.65;max-width:600px;font-size:clamp(1rem,2vw,1.35rem)}
 .atext .ch{position:relative;display:inline}
 .atext .ch i{font-style:normal;opacity:.2;transition:opacity .15s linear}
-.why{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;max-width:1100px;width:100%;position:relative;z-index:2}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:1100px;width:100%;position:relative;z-index:2}
 .why div{border:1px solid rgba(215,226,234,.14);border-radius:24px;padding:20px 18px;background:rgba(255,255,255,.02)}
 .why b{display:block;font-size:30px;font-weight:800;color:#fff;line-height:1}
-.why b em{font-style:normal;color:var(--lime)}
 .why span{display:block;margin-top:8px;font-size:14px;font-weight:300;line-height:1.4;color:rgba(215,226,234,.75)}
 @media (min-width:640px){.about{gap:80px;padding:80px 32px}.about .txt{gap:56px}.d1{left:2%;width:160px}.d2{left:6%;width:140px}.d3{right:2%;width:160px}.d4{right:6%;width:170px}}
 @media (min-width:768px){.about{gap:96px;padding:80px 40px}.about .txt{gap:64px}.d1{left:4%;width:210px}.d2{left:10%;width:180px}.d3{right:4%;width:210px}.d4{right:10%;width:220px}}
@@ -125,7 +131,6 @@ main{overflow-x:clip;background:var(--bg)}
 .slist{max-width:64rem;margin:0 auto}
 .sitem{display:flex;gap:clamp(16px,4vw,56px);align-items:flex-start;padding:32px 0;border-top:1px solid rgba(12,12,12,.15)}
 .sitem:last-child{border-bottom:1px solid rgba(12,12,12,.15)}
-.sitem .num{font-weight:900;line-height:.85;font-size:clamp(3rem,10vw,140px);color:#0C0C0C;flex:none;min-width:1.2em}
 .sitem .bd{flex:1;padding-top:.4em}
 .sitem .row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
 .sitem h3{font-weight:500;text-transform:uppercase;font-size:clamp(1rem,2.2vw,2.1rem)}
@@ -199,6 +204,16 @@ footer a:hover{color:#fff}
   .atext .ch i{opacity:1}
   html{scroll-behavior:auto}
 }
+.portfolio-faq{width:min(calc(100% - 36px),880px);margin:0 auto;padding:clamp(56px,10vw,110px) 0}
+.portfolio-faq h2{font-size:clamp(2rem,6vw,4.5rem);margin-bottom:24px}
+.portfolio-faq details{border-top:1px solid #494d4b;padding:18px 0}
+.portfolio-faq summary{cursor:pointer;font-weight:700}
+.portfolio-faq details p{line-height:1.6;margin:12px 0 0;max-width:65ch}
+.garage-preview{min-height:190px;display:grid;align-content:center;gap:8px;padding:clamp(20px,5vw,56px);border-radius:16px;background:#252a2d;border-left:5px solid var(--lime)}
+.garage-preview strong{font-size:clamp(2rem,6vw,5rem);line-height:1}
+.garage-preview em{color:var(--lime);font-style:normal}
+.why b{font-size:clamp(1rem,3vw,2.4rem)}
+@media(max-width:390px){.terms{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -207,16 +222,16 @@ footer a:hover{color:#fff}
 <!-- ============ 1. HERO ============ -->
 <section class="hero" id="top">
   <nav class="nav fi" style="--dl:0s;--y:-20px" aria-label="Разделы">
-    <a href="#about">Обо мне</a><a href="#price">Цены</a><a href="#projects">Проекты</a><a href="#contact">Контакты</a>
+    <a href="#price">Тарифы</a><a href="#projects">Проекты</a><a href="#faq">FAQ</a><a href="#contact">Контакты</a>
   </nav>
   <div class="hero-grid">
     <div class="hero-copy">
       <span class="hero-brand hero-heading" aria-label="Ctrl плюс S">Ctrl+S</span>
-      <h1>Сайты для малого бизнеса</h1>
-      <p>Делаю сайты с каталогом, расчётом и онлайн-записью. Базовый лендинг от 7 900 ₽ за 2–3 дня после согласования задачи и получения материалов.</p>
+      <h1>Сайты для малого бизнеса с онлайн-записью и каталогом</h1>
+      <p>Помогаю показать услуги, принимать заявки и управлять расписанием. От одностраничного сайта до интернет-магазина или собственной системы записи.</p>
       <div class="hero-actions">
-        <a class="cbtn" href="https://t.me/ctrls_web_bot?start=site" target="_blank" rel="noopener">Обсудить сайт в Telegram</a>
-        <a class="hero-work" href="#kalininy">Посмотреть кейс</a>
+        <a class="cbtn" data-goal="contact_bot" href="https://t.me/ctrls_web_bot?start=site" target="_blank" rel="noopener">Рассчитать стоимость</a>
+        <a class="hero-work" href="#projects">Смотреть работы</a>
       </div>
     </div>
     <div class="obj" id="obj" data-hero3d aria-hidden="true">
@@ -243,31 +258,31 @@ footer a:hover{color:#fff}
     <p class="atext" id="atext">Помогаю малому бизнесу запустить сайт или улучшить существующий. Сначала согласуем задачу, состав работ и цену. Затем покажу рабочую версию, внесу согласованные правки и помогу с публикацией.</p>
   </div>
   <div class="why">
-    <div class="fi" style="--dl:0s"><b>1<em> день</em></b><span>пишете в бота — в тот же день обсуждаем задачу</span></div>
-    <div class="fi" style="--dl:.08s"><b>2–3<em> дня</em></b><span>на базовый лендинг после согласования задачи и получения материалов</span></div>
-    <div class="fi" style="--dl:.16s"><b>2<em> круга</em></b><span>правок уже входят в цену</span></div>
-    <div class="fi" style="--dl:.24s"><b>0<em> ₽</em></b><span>за помощь с доменом и запуском</span></div>
-    <div class="fi" style="--dl:.32s"><b>1<em> мин</em></b><span>чтобы описать задачу в Telegram-боте</span></div>
+    <div class="fi"><b>Задача</b><span>Согласуем сценарии, смету и сроки</span></div>
+    <div class="fi"><b>Показ</b><span>Проверим рабочую версию на телефоне и компьютере</span></div>
+    <div class="fi"><b>Запуск</b><span>Внесу согласованные правки и помогу с публикацией</span></div>
   </div>
-  <a class="cbtn fi" href="https://t.me/ctrls_web_bot?start=site" target="_blank" rel="noopener"><span>Обсудить проект</span></a>
+  <a class="cbtn fi" data-goal="contact_bot" href="https://t.me/ctrls_web_bot?start=site" target="_blank" rel="noopener"><span>Обсудить проект</span></a>
 </section>
 
 <!-- ============ 4. SERVICES ============ -->
 <section class="services" id="price">
-  <h2 class="big-h fi">Услуги</h2>
-  <p class="sub fi">Цены честные и заранее: <b>«от …»</b> вместо «уточняйте». 2 круга правок — в цене.</p>
+  <h2 class="big-h fi">Тарифы</h2>
+  <p class="sub fi">Итоговую смету и сроки согласуем до начала работы.</p>
   <div class="slist" id="slist">
-    <div class="sitem"><span class="num" aria-hidden="true">01</span><div class="bd"><div class="row"><h3>Базовый лендинг</h3><span class="price">от 7 900 ₽</span></div><p>Одна страница с описанием услуг, ценами, контактами и заявкой. Срок 2–3 дня после согласования задачи и получения материалов.</p></div></div>
-    <div class="sitem"><span class="num" aria-hidden="true">02</span><div class="bd"><div class="row"><h3>Сайт-визитка</h3><span class="price">от 12 900 ₽</span></div><p>Несколько разделов для услуг, цен, примеров работ и контактов. Срок зависит от объёма и готовности материалов.</p></div></div>
-    <div class="sitem"><span class="num" aria-hidden="true">03</span><div class="bd"><div class="row"><h3>Каталог или интернет-магазин</h3><span class="price">По смете</span></div><p>Срок и стоимость зависят от количества товаров, фильтров, сценария заказа и интеграций. Согласуем их перед началом работ.</p></div></div>
-    <div class="sitem"><span class="num" aria-hidden="true">04</span><div class="bd"><div class="row"><h3>Telegram-бот</h3><span class="price">от 5 900 ₽</span></div><p>Запись, заказы или ответы на частые вопросы. Оценка зависит от сценариев и подключений.</p></div></div>
-    <div class="sitem"><span class="num" aria-hidden="true">05</span><div class="bd"><div class="row"><h3>Доработка сайта</h3><span class="price">от 2 900 ₽</span></div><p>Исправлю конкретную проблему в мобильной версии, формах, услугах или каталоге.</p></div></div>
+    <div class="sitem"><div class="bd"><div class="row"><h3>Старт</h3><span class="price">от 7 900 ₽</span></div><p>Одностраничный сайт с услугами, ценами, контактами и кнопкой заявки. Срок 2–3 дня при готовых материалах после согласования задачи.</p></div></div>
+    <div class="sitem"><div class="bd"><div class="row"><h3>Бизнес</h3><span class="price">от 24 900 ₽</span></div><p>Сайт для бизнеса с интеграцией готового сервиса онлайн-записи. Ориентир 5–10 дней.</p></div></div>
+    <div class="sitem"><div class="bd"><div class="row"><h3>PRO</h3><span class="price">от 39 900 ₽</span></div><p>Сайт с собственной системой онлайн-записи и админкой для управления расписанием и заявками. Срок от 10 дней.</p></div></div>
+    <div class="sitem"><div class="bd"><div class="row"><h3>Поддержка</h3><span class="price">от 2 990 ₽/мес.</span></div><p>В стартовый пакет входят ежемесячная проверка доступности сайта и формы заявки и до одного часа небольших правок текста, фото или цен. Дополнительные работы согласуем отдельно.</p></div></div>
+    <div class="sitem"><div class="bd"><div class="row"><h3>Каталог или интернет-магазин</h3><span class="price">По смете</span></div><p>Стоимость зависит от ассортимента, фильтров, оформления заказа и интеграций.</p></div></div>
+    <div class="sitem"><div class="bd"><div class="row"><h3>Telegram-бот</h3><span class="price">от 5 900 ₽</span></div><p>Ответы на вопросы, заявки или заказы. Оценка зависит от сценариев и подключений.</p></div></div>
+    <div class="sitem"><div class="bd"><div class="row"><h3>Разовая доработка</h3><span class="price">от 2 900 ₽</span></div><p>Исправление конкретной проблемы в мобильной версии, формах, услугах или каталоге.</p></div></div>
   </div>
   <div class="terms">
     <div><b>До старта</b><span>Согласуем страницы, материалы, смету и срок</span></div>
     <div><b>2 круга правок</b><span>Входят в согласованный объём работ</span></div>
-    <div><b>Запуск</b><span>Помогаю подключить домен и опубликовать сайт</span></div>
-    <div><b>Поддержка</b><span>После запуска исправляю ошибки по согласованному объёму. Новые функции и регулярное сопровождение оцениваю отдельно.</span></div>
+    <div><b>Оплата</b><span>Предлагаю 50% перед стартом и 50% после приёмки. Условия фиксируем до начала работ.</span></div>
+    <div><b>Отдельные расходы</b><span>Домен, хостинг и платные интеграции оплачиваются отдельно. Помогаю с подключением и публикацией.</span></div>
   </div>
 </section>
 
@@ -279,12 +294,17 @@ footer a:hover{color:#fff}
       <small>Коммерческий проект · интернет-магазин мебели</small>
       <h3>Калинины делают</h3>
       <p>Задача — дать покупателям возможность самостоятельно выбрать гримёрное зеркало, столик или другую мебель и оформить заказ на сайте.</p>
-      <p>Я разработал магазин с каталогом, карточками товаров, корзиной и оформлением заказа. Покупатель оставляет заявку, а команда получает её в Telegram и управляет статусами в админке.</p>
+      <p>Я разработал каталог с карточками мебели, корзину и оформление заказа. Покупатель выбирает изделие и оформляет заказ на сайте. Команда получает уведомление в Telegram и обновляет статус заказа в админке.</p>
       <a class="gbtn" href="https://kalininy-delayut.ru/catalog" target="_blank" rel="noopener">Посмотреть каталог</a>
     </div>
     <figure><img src="assets/img/kalininy-catalog.webp" alt="Каталог интернет-магазина «Калинины делают» с фотографиями мебели" width="1240" height="850" loading="lazy" decoding="async"></figure>
   </article>
   <h3 class="examples">Демонстрационные проекты</h3>
+  <article class="case">
+    <div><small>Автосервис</small><h3>Бокс 24</h3><p>Выберите услугу, механика и время. Проверьте, как администратор закрывает окна и отменяет заявки.</p>
+    <a class="gbtn" data-goal="demo_autoservice" href="autoservice/">Открыть демо автосервиса</a></div>
+    <figure class="garage-preview"><strong>БОКС <em>24</em></strong><span>Запись в автосервис</span></figure>
+  </article>
   <div class="stack">
     <article class="slot"><div class="card">
       <div class="ctop"><div class="meta"><small>Фитнес-клуб</small><h4>NØVA FITNESS</h4><div class="feat"><span>3D-зал</span><span>Калькулятор абонементов</span><span>Таймер акции</span></div></div><a class="gbtn" href="fitness/" aria-label="Открыть пример сайта NØVA FITNESS">Открыть сайт</a></div>
@@ -303,7 +323,7 @@ footer a:hover{color:#fff}
       <div class="cimg"><div class="details"><img src="assets/img/t-climbing_zones.webp" alt="Зоны скалодрома" loading="lazy" decoding="async"><img src="assets/img/t-climbing_prices.webp" alt="Тарифы скалодрома" loading="lazy" decoding="async"></div><img src="assets/img/t-climbing_hero.webp" alt="Первый экран сайта Зацеп" loading="lazy" decoding="async"></div>
     </div></article>
     <article class="slot"><div class="card">
-      <div class="ctop"><div class="meta"><small>Ногтевая студия</small><h4>Velvet</h4><div class="feat"><span>Онлайн-запись</span><span>Прайс по вкладкам</span></div></div><a class="gbtn" href="nails/" aria-label="Открыть пример сайта Velvet">Открыть сайт</a></div>
+      <div class="ctop"><div class="meta"><small>Ногтевая студия</small><h4>Velvet</h4><div class="feat"><span>Запись и админка</span><span>Прайс по вкладкам</span></div></div><a class="gbtn" data-goal="demo_velvet" href="nails/" aria-label="Открыть пример сайта Velvet">Открыть сайт</a></div>
       <div class="cimg"><div class="details"><img src="assets/img/t-nails_prices.webp" alt="Прайс ногтевой студии" loading="lazy" decoding="async"><img src="assets/img/t-nails_reviews.webp" alt="Отзывы о студии" loading="lazy" decoding="async"></div><img src="assets/img/t-nails_hero.webp" alt="Первый экран сайта Velvet" loading="lazy" decoding="async"></div>
     </div></article>
   </div>
@@ -316,30 +336,40 @@ footer a:hover{color:#fff}
   <div class="reasons">
     <article class="reason fi"><b class="hero-heading">01</b><h3>На телефоне всё съезжает</h3><p>Если текст, меню или кнопки неудобны на телефоне, клиенту труднее найти нужную услугу.</p></article>
     <article class="reason fi" style="--dl:.08s"><b class="hero-heading">02</b><h3>Нет цен</h3><p>Укажите стартовую цену и поясните, какие работы входят в неё.</p></article>
-    <article class="reason fi" style="--dl:.16s"><b class="hero-heading">03</b><h3>Записаться — это квест</h3><p>Позвонить, найти форму, заполнить 10 полей… Запись должна занимать <em>1 минуту</em>.</p></article>
+    <article class="reason fi" style="--dl:.16s"><b class="hero-heading">03</b><h3>Записаться — это квест</h3><p>Позвонить, найти форму, заполнить 10 полей… Оставьте только поля, нужные для записи.</p></article>
     <article class="reason fi" style="--dl:.24s"><b class="hero-heading">04</b><h3>Непонятно, чем вы лучше</h3><p>Фото работ, отзывы, мастера с опытом — без этого вы <em>«одни из многих»</em>.</p></article>
-    <article class="reason fi" style="--dl:.32s"><b class="hero-heading">05</b><h3>Сайт грузится вечность</h3><p>Каждая лишняя секунда загрузки — <em>минус клиенты</em>.</p></article>
+    <article class="reason fi" style="--dl:.32s"><b class="hero-heading">05</b><h3>Сайт грузится вечность</h3><p>Тяжёлые изображения и скрипты могут замедлять загрузку.</p></article>
   </div>
-  <div style="display:flex;justify-content:center;margin-top:48px"><a class="gbtn fi" href="https://t.me/ctrls_web_bot?start=audit" target="_blank" rel="noopener">Показать свой сайт <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+  <div style="display:flex;justify-content:center;margin-top:48px"><a class="gbtn fi" data-goal="contact_bot" href="https://t.me/ctrls_web_bot?start=audit" target="_blank" rel="noopener">Показать свой сайт <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
 </section>
 
 <!-- ============ 7. CONTACT ============ -->
+<section class="portfolio-faq" id="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title" class="hero-heading">Частые вопросы</h2>
+  <details><summary>Что нужно для старта?</summary><p>Расскажите о бизнесе, услугах и нужных сценариях. Для запуска пригодятся цены, фотографии и контакты. Если материалы ещё готовятся, согласуем, что понадобится и к какому сроку.</p></details>
+  <details><summary>Чем отличается запись в «Бизнесе» и PRO?</summary><p>В «Бизнесе» подключаю готовый сервис записи. PRO включает свою форму, расписание и панель управления. Состав функций согласуем по задаче.</p></details>
+  <details><summary>Когда и как оплачивать?</summary><p>Предлагаю оплату 50/50: половину до старта, остальное после приёмки. Итоговую смету, сроки и условия оплаты согласуем заранее.</p></details>
+  <details><summary>Сколько стоят запуск и сопровождение?</summary><p>Помогаю опубликовать сайт. Домен, хостинг и платные интеграции оплачиваются отдельно. Регулярная поддержка начинается от 2 990 ₽ в месяц, дополнительные задачи оцениваются отдельно.</p></details>
+  <details><summary>Как работают демонстрации записи?</summary><p>Заявки и изменения расписания сохраняются в текущем браузере. В демо можно попробовать роль клиента и администратора. Для общей записи на разных устройствах потребуется сервер.</p></details>
+</section>
+
 <section class="contact" id="contact">
   <h2 class="big-h hero-heading fi">Хотите сайт?</h2>
   <p class="fi">Расскажите, какой сайт нужен или что хотите доработать. Обсудим задачу, состав работ, сроки и стоимость.</p>
   <div class="btns fi">
-    <a class="cbtn" href="https://t.me/ctrls_web_bot?start=site" target="_blank" rel="noopener"><span>Оставить заявку</span></a>
+    <a class="cbtn" data-goal="contact_bot" href="https://t.me/ctrls_web_bot?start=site" target="_blank" rel="noopener"><span>Оставить заявку</span></a>
     <a class="gbtn" href="https://t.me/ctrls_web" target="_blank" rel="noopener">Канал @ctrls_web</a>
   </div>
   <a class="tgcard fi" href="https://t.me/ctrls_web" target="_blank" rel="noopener">
     <img src="assets/img/i-s.webp" alt="">
-    <div><b>Ctrl+S в Telegram</b><span>Новые сайты и как они сделаны, разборы и фишки, которые повышают продажи</span></div>
+    <div><b>Ctrl+S в Telegram</b><span>Новые проекты, разборы сайтов и процесс разработки</span></div>
   </a>
 </section>
 
-<footer><span>© 2026 Ctrl+S · сайты и Telegram-боты для малого бизнеса</span><span><a href="https://t.me/ctrls_web_bot?start=site" target="_blank" rel="noopener">@ctrls_web_bot</a> · <a href="https://t.me/ctrls_web" target="_blank" rel="noopener">@ctrls_web</a></span></footer>
+<footer><span>© 2026 Ctrl+S · сайты и Telegram-боты для малого бизнеса</span><span><a data-goal="contact_bot" href="https://t.me/ctrls_web_bot?start=site" target="_blank" rel="noopener">@ctrls_web_bot</a> · <a href="https://t.me/ctrls_web" target="_blank" rel="noopener">@ctrls_web</a></span></footer>
 </main>
 
+<script src="assets/js/metrika.js" defer></script>
 <script src="assets/js/hero3d.js" defer></script>
 <script>
 (function(){

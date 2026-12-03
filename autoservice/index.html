@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Бокс 24 — демо записи в автосервис</title>
+<meta name="description" content="Попробуйте запись в автосервис и управление расписанием в демонстрации Ctrl+S.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../assets/booking.css">
+<script type="module" src="../assets/js/booking.js"></script>
+<style>
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;background:#111416;color:#eff0ed;font:16px/1.55 system-ui,sans-serif}
+nav,main{width:min(calc(100% - 36px),880px);margin:auto}
+nav{padding:20px 0}a{color:#d0fa68}
+.hero{background:#22292d;border-top:1px solid #4d595d;border-bottom:1px solid #4d595d;padding:clamp(32px,8vw,92px) 18px}
+.hero>div{max-width:880px;margin:auto}
+h1{font-size:clamp(3.4rem,13vw,9rem);font-weight:900;line-height:.95;letter-spacing:-.075em;margin:0}
+h1 span{color:#d0fa68}
+.hero p{max-width:40ch;font-size:clamp(1rem,2.4vw,1.35rem);margin:22px 0 0}
+main{padding:32px 0 60px}h2{margin:0;font-size:clamp(1.7rem,4vw,2.8rem)}
+[data-booking]{--booking-accent:#d0fa68;--booking-surface:#242b2e;--booking-text:#eff0ed;--booking-border:#798583}
+.booking-admin{margin-top:16px}
+</style>
+</head>
+<body>
+<nav aria-label="Портфолио"><a href="../#projects">← Проекты Ctrl+S</a></nav>
+<header class="hero">
+  <div><h1>БОКС <span>24</span></h1><p>Демо автосервиса. Выберите работу и запишитесь на обслуживание.</p></div>
+</header>
+<main id="book">
+  <h2>Запись в автосервис</h2>
+  <div data-booking="autoservice">
+  <p class="booking-note">Демо с вымышленными данными. Заявки и расписание сохраняются в этом браузере. Часовой пояс — Москва.</p>
+  <noscript><p>Для записи в демо включите JavaScript.</p></noscript>
+  <form aria-label="Демонстрационная заявка">
+    <label>Услуга<select name="service" required></select></label>
+    <label>Механик<select name="worker" required></select></label>
+    <label>Дата<select name="date" required></select></label>
+    <label>Время<select name="slot" required></select></label>
+    <button type="submit" disabled>Создать демо-заявку</button>
+  </form>
+  <details class="booking-admin">
+    <summary>Управление расписанием</summary>
+    <p>Выберите мастера и дату. Здесь можно закрыть свободное окно, открыть его снова или отменить демо-заявку.</p>
+    <div class="booking-filters">
+      <label>Механик<select data-admin-worker></select></label>
+      <label>Дата<select data-admin-date></select></label>
+    </div>
+    <ul data-schedule></ul>
+  </details>
+  <p class="booking-status" role="status"></p>
+</div>
+</main>
+</body>
+</html>

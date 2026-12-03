@@ -3,8 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Velvet — студия маникюра и педикюра у Патриарших, Москва</title>
-<meta name="description" content="Velvet Nail Studio у Патриарших: маникюр, педикюр, наращивание и дизайн. Покрытие держится до 3 недель, гарантия 7 дней. Первый визит −20%, онлайн-запись за минуту.">
+<title>Velvet — демо сайта ногтевой студии с онлайн-записью</title>
+<meta name="description" content="Демонстрационный сайт Velvet. Попробуйте выбрать услугу, мастера и время или управлять расписанием.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../assets/booking.css">
+<script type="module" src="../assets/js/booking.js"></script>
 <meta property="og:title" content="Velvet — ногти, которые вдохновляют">
 <meta property="og:image" content="https://wont1a.github.io/portfolio/nails/img/hero.jpg">
 <link rel="preload" as="image" href="img/hero.jpg" fetchpriority="high">
@@ -150,22 +153,6 @@ h2 .r{color:var(--blush)}
 .book .wrap{position:relative}
 .bgrid{max-width:560px}
 .book h2 .script{display:block;font-size:1.2em;color:var(--blush);line-height:.9;margin-top:.05em}
-.book p.lead{margin-top:18px;color:#D3C0BB;max-width:40ch}
-form{margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
-label{display:grid;gap:7px;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:#CDB8B2}
-input,select{font:inherit;font-size:.92rem;letter-spacing:0;text-transform:none;color:#FBF3F0;background:rgba(15,11,11,.55);border:1px solid rgba(212,163,155,.35);border-radius:2px;padding:13px 14px;backdrop-filter:blur(6px)}
-input:focus,select:focus{outline:none;border-color:var(--blush)}
-select option{color:#1a1a1a}
-input::-webkit-calendar-picker-indicator{filter:invert(.85)}
-.times{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}
-.times button{padding:10px 16px;border:1px solid rgba(212,163,155,.4);border-radius:2px;font-size:.82rem;background:rgba(15,11,11,.5);transition:background .3s,color .3s}
-.times button.on{background:var(--blush);color:#2A1715;border-color:var(--blush)}
-form .btn{grid-column:1/-1;justify-content:center;border:0;cursor:pointer;padding:17px}
-.err{grid-column:1/-1;color:#F2B1A8;font-size:.82rem;min-height:1.2em}
-.done{display:none;margin-top:34px;padding:28px;border:1px solid rgba(212,163,155,.4);background:rgba(15,11,11,.6);backdrop-filter:blur(8px)}
-.done.show{display:block;animation:fade .7s both}
-.done .script{font-size:2.6rem;color:var(--blush);line-height:1}
-.done p{margin-top:10px;color:#D9C6C1}
 .contacts{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:90px;padding-top:40px;border-top:1px solid rgba(212,163,155,.2);position:relative}
 .contacts h3{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:1.5rem;color:var(--blush)}
 .contacts p{color:#D3C0BB;font-size:.9rem}
@@ -287,11 +274,18 @@ details[open] .pl::after,details[open] .qa i::after,.qa[open] i::after{transform
   .pbox{grid-template-columns:1fr;gap:30px}
   .book .bg{inset:0}
   .book .bg::after{background:rgba(15,11,11,.78)}
-  form{grid-template-columns:1fr}
   .contacts{grid-template-columns:1fr;margin-top:60px}
   footer{padding-bottom:100px}
 }
 @media (max-width:520px){ .card .cap em{max-height:40px;opacity:1;margin-top:12px;padding-top:10px;border-color:rgba(212,163,155,.4)} .pt{display:none} .sgrid{gap:10px} .cap{padding:14px} .cap b{font-size:.78rem;letter-spacing:.14em} .feat div{font-size:.52rem} }
+@media (max-width:420px){
+  .links a{padding:9px 6px;font-size:.54rem;letter-spacing:.045em}
+  .about,.pbox,.care .wrap,.fgrid{grid-template-columns:minmax(0,1fr)}
+  .stats{gap:12px}
+  .tab{padding:10px 8px;font-size:.65rem;letter-spacing:.07em}
+  .care h2{font-size:clamp(1.55rem,7.3vw,2.3rem);overflow-wrap:anywhere}
+  .book{scroll-margin-top:64px}
+}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important} html{scroll-behavior:auto}
   .in1,.rv,.chip{opacity:1;transform:none} h1 .script{clip-path:none} .mtext .w{color:#2A1D1B}
@@ -335,7 +329,6 @@ details[open] .pl::after,details[open] .qa i::after,.qa[open] i::after{transform
       <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"><path d="M6 3h12l4 6-10 12L2 9Z"/><path d="M2 9h20M8.5 3 12 21 15.5 3"/></svg>Премиальные<br>материалы</div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5Z"/><path d="m8.5 12 2.5 2.5 4.5-5" stroke-linecap="round"/></svg>Стерильно<br>и безопасно</div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2" stroke-linecap="round"/></svg>Опытные<br>мастера</div>
     </div>
   </div>
-  <div class="side in1" style="animation-delay:1.8s"><a href="https://t.me/" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.4 4.2 2.9 11.4c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8L23 5.6c.3-1.3-.5-1.9-1.6-1.4ZM8.6 14l9.6-6.1c.5-.3.9-.1.5.2l-8 7.3-.3 3.3L8.6 14Z"/></svg></a><a href="https://vk.com/" aria-label="ВКонтакте"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.8 18c-6 0-9.4-4.1-9.6-11h3c.1 5 2.3 7.2 4.1 7.6V7h2.8v4.3c1.7-.2 3.6-2.2 4.2-4.3h2.8c-.5 2.7-2.4 4.7-3.8 5.5 1.4.7 3.6 2.4 4.4 5.5h-3.1c-.6-2-2.2-3.6-4.5-3.8V18Z"/></svg></a><i></i><span>Мы в соцсетях</span></div>
   <a class="badge in1" style="animation-delay:2s" href="#book" aria-label="Записаться онлайн">
     <svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="c" d="M60 60m-47 0a47 47 0 1 1 94 0a47 47 0 1 1-94 0"/></defs>
     <text font-size="8.6" letter-spacing="3.2" fill="#EFE3DF" font-family="Montserrat, sans-serif"><textPath href="#c">ЗАПИСЬ ОНЛАЙН • VELVET NAIL STUDIO •</textPath></text></svg>
@@ -344,7 +337,7 @@ details[open] .pl::after,details[open] .qa i::after,.qa[open] i::after{transform
 
 <section class="about" id="about">
   <div class="txt rv">
-    <span class="kick caps">Добро пожаловать в Velvet</span>
+    <span class="kick caps">Velvet · демонстрационный сайт</span>
     <h2>Красота. Забота.<br><span class="r">Уверенность.</span></h2>
     <p>Мы верим, что важна каждая деталь. Мягкие кресла, ароматный чай и мастер, который слышит, какой результат вы хотите. Час, который вы проводите только для себя.</p>
     <span class="sign script">Побалуйте себя ♡</span>
@@ -402,36 +395,41 @@ details[open] .pl::after,details[open] .qa i::after,.qa[open] i::after{transform
   </div>
 </section>
 <section class="reviews"><div class="wrap"><div class="rhead rv"><span class="kick caps">Отзывы</span><h2>Нам <span class="r">доверяют</span></h2><p>4,9 из 5 — средняя оценка клиенток, больше 300 отзывов.</p></div><div class="rgrid"><figure class="rev rv"><div class="stars" aria-label="5 из 5">★★★★★</div><blockquote>Хожу третий месяц. Покрытие стабильно держится три недели, ни одного скола. Очень уютно, всегда предлагают чай.</blockquote><figcaption><b>Марина</b><span>Маникюр + гель-лак</span></figcaption></figure><figure class="rev rv"><div class="stars" aria-label="5 из 5">★★★★★</div><blockquote>Пришла со своим ногтем, сломанным под корень. Ушла с идеальным миндалём. Алина объяснила, как ухаживать.</blockquote><figcaption><b>Екатерина</b><span>Наращивание у Алины</span></figcaption></figure><figure class="rev rv"><div class="stars" aria-label="5 из 5">★★★★★</div><blockquote>Записалась онлайн за минуту, пришло напоминание за день. Массаж стоп отдельная любовь.</blockquote><figcaption><b>Ольга</b><span>SPA-педикюр</span></figcaption></figure></div></div></section>
-<section class="faq" id="faq"><div class="wrap fgrid"><div class="rv"><span class="kick caps">Частые вопросы</span><h2>Ответим <span class="r">заранее</span></h2><p class="fp">Не нашли ответ? Напишите в Telegram, отвечаем в течение 15 минут.</p></div><div><details class="qa rv"><summary>Сколько держится покрытие?<i aria-hidden="true"></i></summary><p>В среднем 3 недели. Если появился скол раньше 7 дней, исправим бесплатно.</p></details><details class="qa rv"><summary>Можно ли прийти со снятием чужого покрытия?<i aria-hidden="true"></i></summary><p>Да. Снятие стоит 300 ₽, а при записи на маникюр с покрытием бесплатно.</p></details><details class="qa rv"><summary>Делаете маникюр беременным?<i aria-hidden="true"></i></summary><p>Да, используем материалы без резкого запаха и сокращаем время процедуры. Предупредите мастера при записи.</p></details><details class="qa rv"><summary>Как подготовиться к визиту?<i aria-hidden="true"></i></summary><p>Ничего специально делать не нужно. Если хотите сложный дизайн, сохраните пару фото примеров.</p></details><details class="qa rv"><summary>Как часто нужна коррекция наращивания?<i aria-hidden="true"></i></summary><p>Раз в 3–4 недели. Коррекция стоит 2 800 ₽.</p></details><details class="qa rv"><summary>Можно ли выбрать цвет заранее?<i aria-hidden="true"></i></summary><p>Да, у нас больше 120 оттенков. Выберите цвет на первом экране, и он попадёт в вашу заявку.</p></details><details class="qa rv"><summary>Есть ли подарочные сертификаты?<i aria-hidden="true"></i></summary><p>Да, от 2 000 ₽ на любую сумму или услугу. Электронные или в конверте, действуют 6 месяцев.</p></details></div></div></section>
+<section class="faq" id="faq"><div class="wrap fgrid"><div class="rv"><span class="kick caps">Частые вопросы</span><h2>Ответим <span class="r">заранее</span></h2><p class="fp">Условия приведены для примера сайта студии.</p></div><div><details class="qa rv"><summary>Сколько держится покрытие?<i aria-hidden="true"></i></summary><p>В среднем 3 недели. Если появился скол раньше 7 дней, исправим бесплатно.</p></details><details class="qa rv"><summary>Можно ли прийти со снятием чужого покрытия?<i aria-hidden="true"></i></summary><p>Да. Снятие стоит 300 ₽, а при записи на маникюр с покрытием бесплатно.</p></details><details class="qa rv"><summary>Делаете маникюр беременным?<i aria-hidden="true"></i></summary><p>Да, используем материалы без резкого запаха и сокращаем время процедуры. Предупредите мастера при записи.</p></details><details class="qa rv"><summary>Как подготовиться к визиту?<i aria-hidden="true"></i></summary><p>Ничего специально делать не нужно. Если хотите сложный дизайн, сохраните пару фото примеров.</p></details><details class="qa rv"><summary>Как часто нужна коррекция наращивания?<i aria-hidden="true"></i></summary><p>Раз в 3–4 недели. Коррекция стоит 2 800 ₽.</p></details><details class="qa rv"><summary>Можно ли выбрать цвет заранее?<i aria-hidden="true"></i></summary><p>Да, у нас больше 120 оттенков. Выберите цвет на первом экране, и он попадёт в вашу заявку.</p></details><details class="qa rv"><summary>Есть ли подарочные сертификаты?<i aria-hidden="true"></i></summary><p>Да, от 2 000 ₽ на любую сумму или услугу. Электронные или в конверте, действуют 6 месяцев.</p></details></div></div></section>
 <section class="book" id="book">
   <div class="bg" data-img="book"></div>
   <div class="wrap">
     <div class="bgrid rv">
       <span class="kick caps">Готовы сиять?</span>
       <h2>Запишитесь<span class="script">сегодня</span></h2>
-      <p class="lead">Выберите услугу и удобное время. Мы перезвоним, чтобы подтвердить запись.</p>
-      <form id="f" novalidate>
-        <label>Имя<input name="name" autocomplete="given-name" placeholder="Анна"></label>
-        <label>Телефон<input name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__"></label>
-        <label>Услуга<select name="svc"><option>Маникюр + гель-лак</option><option>Маникюр без покрытия</option><option>Наращивание</option><option>Педикюр + гель-лак</option><option>SPA-педикюр</option><option>Маникюр + педикюр</option></select></label>
-        <label>Дата<input name="date" type="date"></label>
-        <label>Мастер<select name="master"><option>Любой свободный</option><option>Алина</option><option>Вероника</option><option>Дарья</option></select></label>
-        <label>Пожелания<input name="note" placeholder="Например: цвет «Нюд»"></label>
-        <div class="times" role="radiogroup" aria-label="Время"><button type="button" role="radio" aria-checked="false">10:00</button><button type="button" role="radio" aria-checked="false">12:00</button><button type="button" role="radio" aria-checked="false">14:30</button><button type="button" role="radio" aria-checked="false">17:00</button><button type="button" role="radio" aria-checked="false">19:30</button></div>
-        <div class="err" id="err" role="alert"></div>
-        <button class="btn" type="submit">Записаться <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
-      </form>
-      <div class="done" id="done" role="status"><span class="script">Вы записаны!</span><p id="sum"></p></div>
+<div data-booking="velvet">
+  <p class="booking-note">Демо с вымышленными данными. Заявки и расписание сохраняются в этом браузере. Часовой пояс — Москва.</p>
+  <noscript><p>Для записи в демо включите JavaScript.</p></noscript>
+  <form aria-label="Демонстрационная заявка">
+    <label>Услуга<select name="service" required></select></label>
+    <label>Мастер<select name="worker" required></select></label>
+    <label>Дата<select name="date" required></select></label>
+    <label>Время<select name="slot" required></select></label>
+    <label>Демо-оттенок<select name="shade"><option value="">Без выбора</option><option>Пудровая роза</option><option>Нюд</option><option>Мокко</option><option>Молочный</option><option>Нуар</option></select></label>
+    <button type="submit" disabled>Создать демо-заявку</button>
+  </form>
+  <details class="booking-admin">
+    <summary>Управление расписанием</summary>
+    <p>Выберите мастера и дату. Здесь можно закрыть свободное окно, открыть его снова или отменить демо-заявку.</p>
+    <div class="booking-filters">
+      <label>Мастер<select data-admin-worker></select></label>
+      <label>Дата<select data-admin-date></select></label>
     </div>
-    <div class="contacts">
-      <div><h3>Адрес</h3><p>Москва, ул. Малая Бронная, 15, 2 этаж<br>Патриаршие пруды, 7 минут от м. «Маяковская»<br>вход со двора, парковка для клиенток</p></div>
-      <div><h3>Часы работы</h3><p>Ежедневно 9:00–21:00<br>последняя запись в 19:30</p></div>
-      <div><h3>Связаться</h3><p>Telegram: @velvet_nails_msk<br><a href="https://t.me/" target="_blank" rel="noopener">Написать в Telegram</a></p></div>
+    <ul data-schedule></ul>
+  </details>
+  <p class="booking-status" role="status"></p>
+</div>
     </div>
+    <div class="contacts"><div><h3>Демонстрационный проект</h3><p><a href="../#projects">Вернуться к проектам Ctrl+S</a></p></div></div>
   </div>
 </section>
 </main>
-<div class="first" id="first" aria-hidden="true"><p><b>Первый визит −20%</b>Свободные окна сегодня: <i id="slotsToday">—</i></p><a class="btn" href="#book" tabindex="-1">Записаться</a></div>
+<div class="first" id="first" aria-hidden="true"><p><b>Первый визит −20%</b>Демонстрация онлайн-записи</p><a class="btn" href="#book" tabindex="-1">Записаться</a></div>
 <footer>© 2026 Velvet Nail Studio · Москва, Патриаршие пруды</footer>
 
 <script>
@@ -469,19 +467,14 @@ const cur=()=>tabs.findIndex(t=>t.classList.contains('on')); addEventListener('r
 const hs=$$('.hs'), sws=$$('.sw'); let shadeName='Пудровая роза';
 sws.forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.i; sws.forEach(x=>x.classList.toggle('on',x===b)); hs.forEach((h,j)=>h.classList.toggle('on',j===i));
   shadeName=b.dataset.n; const t=$('#shade'); t.animate([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:450}); t.textContent=shadeName}));
-$('#shadeBook').addEventListener('click',()=>{f.elements['note'].value='Цвет: '+shadeName});
-$$('.tome').forEach(b=>b.addEventListener('click',()=>{f.elements['master'].value=b.dataset.m; secs[secs.length-1].scrollIntoView({behavior:reduce?'auto':'smooth'})}));
-const f=$('#f'), err=$('#err'); let time='';
-const today=new Date(); today.setMinutes(today.getMinutes()-today.getTimezoneOffset()); f.elements['date'].min=today.toISOString().slice(0,10);
-$$('.times button').forEach(b=>b.addEventListener('click',()=>{$$('.times button').forEach(x=>{x.classList.remove('on');x.setAttribute('aria-checked','false')});b.classList.add('on');b.setAttribute('aria-checked','true');time=b.textContent}));
-f.addEventListener('submit',e=>{e.preventDefault(); const v=n=>f.elements[n].value.trim();
-  if(!v('name')) return err.textContent='Укажите имя, чтобы мастер знал, как к вам обращаться.';
-  if(v('phone').replace(/\D/g,'').length<10) return err.textContent='Укажите телефон: на него придёт подтверждение записи.';
-  if(!v('date')) return err.textContent='Выберите дату визита.';
-  if(!time) return err.textContent='Выберите удобное время.';
-  const d=new Date(v('date')+'T12:00').toLocaleDateString('ru-RU',{day:'numeric',month:'long',weekday:'long'});
-  $('#sum').textContent=v('name')+', ждём вас '+d+' в '+time+'. Услуга: '+v('svc')+'. Мастер: '+v('master')+'. Мы позвоним за день, чтобы напомнить.';
-  f.style.display='none'; $('#done').classList.add('show')});
+const booking = $('[data-booking]');
+$('#shadeBook').addEventListener('click', () => {
+  booking.dispatchEvent(new CustomEvent('booking-shade', { detail: shadeName }));
+});
+$$('.tome').forEach(button => button.addEventListener('click', () => {
+  booking.dispatchEvent(new CustomEvent('booking-worker', { detail: button.dataset.m }));
+  $('#book').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+}));
 </script>
 <script>
 /* Фото из папки img: если файл есть, он появляется поверх текстуры, если нет, остаётся текстура.
@@ -511,8 +504,6 @@ f.addEventListener('submit',e=>{e.preventDefault(); const v=n=>f.elements[n].val
   function upd(){ var show=past&&!inBook; el.classList.toggle('show',show); el.setAttribute('aria-hidden',String(!show)); el.querySelector('a').tabIndex=show?0:-1; }
   addEventListener('scroll',function(){ past=scrollY>innerHeight*.8; upd(); },{passive:true});
   if('IntersectionObserver' in window) new IntersectionObserver(function(es){ inBook=es[0].isIntersecting; upd(); },{threshold:.1}).observe(book);
-  var h=new Date().getHours(), all=['10:00','12:00','14:30','17:00','19:30'], left=all.filter(function(t){ return +t.slice(0,2)>h; }).slice(0,3);
-  document.getElementById('slotsToday').textContent=left.length?left.join(' · '):'завтра с 10:00';
 })();
 </script>
 </body>
